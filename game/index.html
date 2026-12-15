@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second Look — The Twinlight Gallery</title>
+<meta name="description" content="A spot-the-difference gallery: six paintings hang twice, and every quiet change between the Original and its Twin is yours to find.">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #241b12;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  #stage {
+    width: min(100vw, calc(100vh * 16 / 9));
+    aspect-ratio: 16 / 9;
+  }
+  canvas {
+    display: block; width: 100%; height: 100%;
+    border-radius: 6px;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.55);
+    touch-action: none;
+    user-select: none; -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Second Look, a spot the difference game. Two near-identical paintings hang side by side; click every difference between them."></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
